@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voyage — Accueil</title>
+  <meta name="description" content="Maquette de site de voyage en HTML, CSS et Bootstrap." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar py-3">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+          <img src="assets/img/Logo_voyage.png" width="15%" alt="Logo de Voyage"  />
+
+        <nav class="main-nav d-flex flex-wrap justify-content-center gap-2 gap-lg-3 mx-lg-auto">
+          <a class="pill-link active" href="#accueil">ACCUEIL</a>
+          <a class="pill-link" href="#featured">PLUS BELLES DESTINATIONS</a>
+          <a class="pill-link" href="#galerie">GALERIE</a>
+          <a class="pill-link" href="#contact">POSTES</a>
+          <a class="pill-link pill-link--accent" href="#reserver">CONNEXION</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero-section section-space">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-5">
+            <div class="booking-card h-100">
+              <div class="mini-title">Planifiez votre prochaine aventure</div>
+              <h1 class="hero-title">Trouvez la destination idéale pour vos vacances.</h1>
+              <p class="hero-text">Réservez un séjour inspiré par les plus beaux endroits du monde.</p>
+
+              <form id="reserver" class="row g-3 mt-1">
+                <div class="col-md-6">
+                  <label class="form-label" for="departure">Départ</label>
+                  <input class="form-control custom-input" id="departure" type="text" placeholder="Paris" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="destination">Destination</label>
+                  <input class="form-control custom-input" id="destination" type="text" placeholder="Dubaï" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="date-start">Date aller</label>
+                  <input class="form-control custom-input" id="date-start" type="date" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="date-end">Date retour</label>
+                  <input class="form-control custom-input" id="date-end" type="date" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="travelers">Voyageurs</label>
+                  <select class="form-select custom-input" id="travelers">
+                    <option>1 adulte</option>
+                    <option>2 adultes</option>
+                    <option>3 adultes</option>
+                    <option>4 adultes</option>
+                    <option>5 adultes</option>
+                    <option>Famille</option>
+                    <option>Groupe</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="budget">Budget</label>
+                  <select class="form-select custom-input" id="budget">
+                    <option>Standard</option>
+                    <option>Confort</option>
+                    <option>Premium</option>
+                  </select>
+                </div>
+                <div class="col-12 pt-1">
+                  <button type="submit" class="btn btn-booking w-100">Rechercher un voyage</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="hero-visual h-100">
+              <div class="hero-photo">
+                <img src="assets/img/montagne.png" alt="Lac de montagne" class="img-fluid rounded-4" />
+              </div>
+              <div class="hero-info">
+                <div>
+                  <span class="info-kicker">Séjour recommandé</span>
+                  <h2 class="info-title">Lac de montagne</h2>
+                </div>
+                <ul class="info-list list-unstyled mb-0">
+                  <li>✔ 7 nuits en pleine nature</li>
+                  <li>✔ Hébergement avec vue</li>
+                  <li>✔ Activités outdoor incluses</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="promo-banner mt-4 h-25">
+          <div class="promo-image">
+            <img src="assets/img/posey.png" alt="Promo" class="img-fluid rounded-2" />
+          </div>
+          <div class="promo-plane">✈</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section-space pt-0">
+      <div class="container">
+        <div class="section-heading text-center mb-5">
+          <span class="section-kicker">Best Choice</span>
+          <h2>Découvrez nos destinations coup de cœur</h2>
+          <p>Des plages paradisiaques aux villes futuristes, trouvez l’inspiration pour votre prochain départ.</p>
+        </div>
+
+        <div class="featured-stack">
+          <article class="feature-card">
+            <div class="feature-image canaries">
+              <img src="assets/img/ile_canarie.jpg" alt="Îles Canaries" class="img-fluid" />
+            </div>
+            <div class="feature-content text-center">
+              <span class="tag-badge">Voyage</span>
+              <span class="tag-badge tag-badge--accent">Nature</span>
+              <h3>Îles Canaries</h3>
+              <p>Soleil, sable fin et ambiance océanique pour un séjour dépaysant toute l’année.</p>
+              <a href="#galerie" class="btn btn-feature">Voir plus</a>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-image dubai">
+              <img src="assets/img/burj-khalifa.jpg" alt="Burj Khalifa" class="img-fluid rounded-4" />
+            </div>
+            <div class="feature-content text-center">
+              <span class="tag-badge">Ville</span>
+              <span class="tag-badge tag-badge--accent">Luxe</span>
+              <h3>Dubaï</h3>
+              <p>Architecture iconique, hôtels prestigieux et activités inoubliables dans le désert.</p>
+              <a href="#galerie" class="btn btn-feature">Voir plus</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--section galerie-->
+
+    <section id="galerie" class="gallery-section section-space">
+      <div class="container">
+        <div class="section-heading text-center mb-5">
+          <span class="section-kicker">Destination</span>
+          <h2>Choisissez parmi nos meilleures idées de vacances</h2>
+          <p>Voici des lieux de vacances variés, inspirants et qui ferons palpiter vos vacances.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="gallery-card card-purple">
+              <div>
+                <span class="gallery-overline">Voyage & évasion</span>
+                <h3>Préparez votre prochaine destination</h3>
+              </div>
+              <p>Explorez une sélection moderne de séjours balnéaires, urbains et culturels.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            
+            <article class="gallery-card image-card">
+                <img src="assets/img/inde2.jpg" alt="Inde" class="img-fluid rounded-4" />
+              <div class="gallery-caption">
+                
+                <h3>Inde</h3>
+                
+              </div>
+            </article>
+
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="gallery-card image-card">
+              <img src="assets/img/malaysia.jpg" alt="Malaisie" class="img-fluid rounded-4" />
+              <div class="gallery-caption">
+                <h3>Malaisie</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="gallery-card image-card">
+              <img src="assets/img/suède.jpg" alt="Suède" class="img-fluid rounded-4" />
+              <div class="gallery-caption">
+                <h3>Suède</h3>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="gallery-card image-card">
+              <img src="assets/img/france.jpg" alt="France" class="img-fluid rounded-4" />
+              <div class="gallery-caption">
+                <h3>France</h3>
+                <p>Paris</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="gallery-card card-yellow">
+              <div>
+                <span class="gallery-overline">Inspiration</span>
+                <h3>Des vacances sur mesure</h3>
+              </div>
+              <p>Entre city break, patrimoine, nature et bord de mer, créez le voyage qui vous ressemble.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="gallery-card image-card">
+              <img src="assets/img/royaume_uni.jpg" alt="Royaume-Uni" class="img-fluid rounded-4" />  
+              <div class="gallery-caption">
+                <h3>Royaume-Uni</h3>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="gallery-card image-card">
+              <img src="assets/img/tchequie2.jpg" alt="Tchéquie" class="img-fluid rounded-4" />
+              <div class="gallery-caption">
+                <h3>Tchéquie</h3>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="gallery-card image-card">
+              <img src="assets/img/grèce.jpg" alt="Grèce" class="img-fluid rounded-4" />
+              <div class="gallery-caption">
+                <h3>Grèce</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer-section">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-4">
+          <div class="footer-brand-block h-100">
+            <img src="assets/img/Logo_voyage.png" width="40%" alt="Logo de Voyage"  />
+            </a>
+            <p class="footer-text">Une agence de voyage au topt du top, avec nous vous allez découvrir des destinations uniques et des expériences inoubliables.
+              Touchez le ciel, explorez les merveilles du monde et créez des souvenirs qui dureront toute une vie. Votre prochaine aventure commence ici.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="footer-newsletter h-100">
+            <div class="row g-4 align-items-center h-100">
+              <div class="col-md-7">
+                <span class="section-kicker text-white-50">Newsletter</span>
+                <h2>Recevez nos prochaines idées d’évasion</h2>
+                <ul class="footer-points list-unstyled mb-0">
+                  <li>Offres spéciales et bons plans</li>
+                  <li>Destinations tendance</li>
+                  <li>Guides pratiques pour voyager sereinement</li>
+                </ul>
+              </div>
+              <div class="col-md-5">
+                <form class="newsletter-form">
+                  <input type="email" class="form-control custom-input custom-input-light" placeholder="Votre adresse e-mail" />
+                  <button class="btn btn-outline-light rounded-pill px-4" type="submit">S’inscrire</button>
+                </form>
+                <div class="footer-socials mt-4">
+                  <a href="#" aria-label="Instagram">◌</a>
+                  <a href="#" aria-label="Twitter">◌</a>
+                  <a href="#" aria-label="Facebook">◌</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
